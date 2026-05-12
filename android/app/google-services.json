@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491381389650",
+    "project_id": "outdoor-rental-58ab4",
+    "storage_bucket": "outdoor-rental-58ab4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491381389650:android:2794d195b49a4f3ece228b",
+        "android_client_info": {
+          "package_name": "com.example.outdoor_rental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRfbOiMneBsx2Z1eK00UXF4g_-8D1rYDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
